@@ -7,6 +7,20 @@ el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
 ---
 
+## [No publicado]
+
+### Cambiado
+- La antigua app "todo en uno" de escritorio se discontinuó en diciembre de
+  2026. Este repositorio continúa únicamente la línea **Lite** y la app
+  **Android**; el histórico completo queda archivado en
+  [LagunaMedia-App](https://github.com/JonathanDevHurtado/LagunaMedia-App).
+
+### Agregado
+- **Android 3.1.0**: APK firmado con v1 + v2 + v3, ABIs `arm64-v8a` y
+  `armeabi-v7a`, ~108 MiB.
+
+---
+
 ## [1.0.4] — 2026-10-23
 
 Funciona de fábrica: el motor actualizado viaja dentro de la app y la
