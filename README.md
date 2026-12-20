@@ -10,26 +10,32 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-Propietaria-red.svg" alt="Licencia: Propietaria" /></a>
-  <img src="https://img.shields.io/badge/Versión-1.0.4-blue.svg" alt="Versión 1.0.4" />
+  <img src="https://img.shields.io/badge/Escritorio-1.0.4-blue.svg" alt="Escritorio 1.0.4" />
+  <img src="https://img.shields.io/badge/Android-3.1.0-3DDC84.svg" alt="Android 3.1.0" />
   <img src="https://img.shields.io/badge/Plataforma-Linux%20%7C%20Windows-lightgrey.svg" alt="Plataforma: Linux y Windows" />
   <img src="https://img.shields.io/badge/Tamaño-102--153%20MB-informational.svg" alt="Tamaño del binario" />
   <img src="https://img.shields.io/badge/Telemetría-ninguna-success.svg" alt="Sin telemetría" />
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/⬇%20Descargar-última%20versión-yellow.svg" alt="Descargar la última versión" /></a>
+  <a href="../../releases"><img src="https://img.shields.io/badge/⬇%20Descargar-Releases-yellow.svg" alt="Descargar" /></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Historial-1.0.4-informational.svg" alt="Historial de cambios" /></a>
 </p>
 
 ---
 
 Este repositorio distribuye **sólo los binarios compilados** de Laguna Media
-Lite para **Linux** (Flatpak y AppImage) y **Windows** (portable). El código
-fuente no se publica: es un proyecto propietario.
+Lite para **Linux** (Flatpak y AppImage), **Windows** (portable) y **Android**
+(APK). El código fuente no se publica: es un proyecto propietario.
 
-Lite es la variante mínima de **Laguna Media**: hace dos cosas —descargar de
-YouTube/TikTok y convertir formatos— y las hace rápido, sin reproductores, sin
-biblioteca, sin temas y sin configuración.
+Laguna Media Lite hace dos cosas —descargar de YouTube/TikTok y convertir
+formatos— y las hace rápido, sin reproductores, sin biblioteca, sin temas y sin
+configuración. Es la línea activa del proyecto.
+
+> **Nota de archivo.** La antigua app "todo en uno" de escritorio se
+> discontinuó en diciembre de 2026. Su código y sus binarios se conservan como
+> archivo histórico en
+> [LagunaMedia-App](https://github.com/JonathanDevHurtado/LagunaMedia-App).
 
 ---
 
@@ -57,23 +63,21 @@ biblioteca, sin temas y sin configuración.
 
 ## Qué es Laguna Media Lite
 
-| | Laguna Media | Laguna Media Lite |
-|---|---|---|
-| Descargar YouTube / TikTok | ✅ | ✅ |
-| Convertir audio y video | ✅ | ✅ |
-| Reproductor de música y video | ✅ | ❌ |
-| Conversión de códec (H.264/HEVC/AV1) | ✅ | ❌ |
-| Biblioteca con miniaturas y caché | ✅ | ❌ |
-| Temas y personalización | ✅ | ❌ (tema fijo) |
-| Secciones | 7 (pestañas) | **3 (barra lateral)** |
-| Arranque | ~3 s | **casi instantáneo** |
-| AppImage para Linux | 163 MB | **153 MB** |
-| Flatpak para Linux | — | **107 MB** |
-| Portable para Windows | 112 MB | **102 MB** |
+Tres secciones en una barra lateral y nada más:
 
-Si además querés reproductor, biblioteca y temas, usá la app completa:
-**[Laguna Media](https://github.com/JonathanDevHurtado/LagunaMedia-App)**. Para
-Android, el APK es el mismo en los dos repositorios.
+| Función | Estado |
+|---|---|
+| Descargar YouTube / TikTok | ✅ |
+| Convertir audio y video | ✅ |
+| Reproductor de música y video | ❌ |
+| Conversión de códec (H.264/HEVC/AV1) | ❌ |
+| Biblioteca con miniaturas y caché | ❌ |
+| Temas y personalización | ❌ (tema fijo) |
+| Arranque | casi instantáneo |
+| AppImage / Flatpak / Windows | 153 MB / 107 MB / 102 MB |
+
+La app **Android 3.1.0** tiene el mismo alcance: descargar y convertir, sin
+reproductor, biblioteca ni temas.
 
 ---
 
@@ -93,16 +97,17 @@ Android, el APK es el mismo en los dos repositorios.
 
 ## Descargas
 
-Todos los binarios de la última versión están en
-**[Releases → última versión](../../releases/latest)**.
+Escritorio y Android se versionan por separado: **Lite 1.0.4** (Linux/Windows)
+y **Android 3.1.0**. Cada archivo enlaza a su Release.
 
 | Archivo | Plataforma | Requisitos |
 |---|---|---|
-| [`LagunaMediaLite-x86_64.flatpak`](../../releases/latest/download/LagunaMediaLite-x86_64.flatpak) | Linux x86_64 | Flatpak 1.10+ (Fedora, Ubuntu, Debian, Arch…) |
-| [`LagunaMediaLite-x86_64.AppImage`](../../releases/latest/download/LagunaMediaLite-x86_64.AppImage) | Linux x86_64 | glibc 2.35+ (Fedora 36+, Ubuntu 22.04+, Debian 12+) y `libfuse2` |
-| [`LagunaMediaLite-portable-win64.zip`](../../releases/latest/download/LagunaMediaLite-portable-win64.zip) | Windows 10 / 11 x64 | Ninguno (portable, sin instalador) |
-| [`LagunaMedia-Android.apk`](../../releases/latest/download/LagunaMedia-Android.apk) | Android 7.0+ (API 24), cualquier arquitectura | ~212 MB de espacio libre |
-| [`SHA256SUMS.txt`](../../releases/latest/download/SHA256SUMS.txt) | — | Huellas SHA-256 para verificar la descarga |
+| [`LagunaMediaLite-x86_64.flatpak`](../../releases/download/v1.0.4/LagunaMediaLite-x86_64.flatpak) | Linux x86_64 | Flatpak 1.10+ (Fedora, Ubuntu, Debian, Arch…) |
+| [`LagunaMediaLite-x86_64.AppImage`](../../releases/download/v1.0.4/LagunaMediaLite-x86_64.AppImage) | Linux x86_64 | glibc 2.35+ (Fedora 36+, Ubuntu 22.04+, Debian 12+) y `libfuse2` |
+| [`LagunaMediaLite-portable-win64.zip`](../../releases/download/v1.0.4/LagunaMediaLite-portable-win64.zip) | Windows 10 / 11 x64 | Ninguno (portable, sin instalador) |
+| [`LagunaMedia-Android.apk`](../../releases/download/v3.1.0/LagunaMedia-Android.apk) | Android 7.0+ (API 24) | ~110 MB de descarga |
+| [`SHA256SUMS.txt` (escritorio)](../../releases/download/v1.0.4/SHA256SUMS.txt) | — | Huellas SHA-256 de los binarios de escritorio |
+| [`SHA256SUMS.txt` (Android)](../../releases/download/v3.1.0/SHA256SUMS.txt) | — | Huella SHA-256 del APK |
 
 ### Verificar la descarga (recomendado)
 
@@ -158,13 +163,13 @@ Si el sistema no tiene FUSE habilitado:
 2. Cuando Android lo pida, permití **instalar apps de orígenes desconocidos**
    para esa app (explorador o navegador).
 3. La primera vez, la app copia el motor yt-dlp incluido en el APK
-   (`2026.10.21`) y prepara FFmpeg/aria2c: puede tardar unos segundos. Después
+   (`2026.12.12`) y prepara FFmpeg/aria2c: puede tardar unos segundos. Después
    arranca al instante.
 
-Es el **mismo APK** que publica Laguna Media: la versión Android ya tiene el
-alcance de Lite (descargar de YouTube/TikTok y convertir, sin reproductor,
-biblioteca ni temas). Está firmado con la clave de release y soporta páginas
-de memoria de 16 KB, el requisito de los Android nuevos.
+La app Android es un proyecto nativo propio (Kotlin + Jetpack Compose) con el
+mismo alcance que Lite: descargar de YouTube/TikTok y convertir, sin
+reproductor, biblioteca ni temas. Está firmada con v1 + v2 + v3, soporta
+páginas de memoria de 16 KB y se instala como `com.lagunamedia.app`.
 
 ```bash
 adb install -r LagunaMedia-Android.apk
@@ -248,9 +253,9 @@ No hace falta instalar Python, FFmpeg ni yt-dlp: van incluidos en el binario.
 
 ## Cómo está construida
 
-Lite no es una versión "capada" de la app completa: es un proyecto aparte que
-comparte el mismo motor y el mismo contrato de nombres, pero no importa nada de
-la app grande.
+Lite es un proyecto independiente: no importa código de la antigua app "todo
+en uno" (hoy archivada), aunque comparte el mismo motor y el mismo contrato de
+nombres.
 
 | Pieza | Tecnología |
 |---|---|
@@ -357,10 +362,9 @@ Porque incluye Python, Qt y FFmpeg estático. Es el costo de funcionar sin
 dependencias en cualquier equipo.
 
 **¿Hay versión Android de Lite?**
-Sí. Se publica `LagunaMedia-Android.apk` en este repositorio: es la misma app
-nativa que la completa y su alcance coincide con Lite (descargar y convertir,
-sin reproductor, biblioteca ni temas). Está firmada con la clave de release y
-soporta páginas de 16 KB.
+Sí. Se publica `LagunaMedia-Android.apk` en este repositorio: es una app nativa
+propia con el mismo alcance que Lite (descargar y convertir, sin reproductor,
+biblioteca ni temas). Está firmada con v1 + v2 + v3 y soporta páginas de 16 KB.
 
 **¿Por qué no publican el código?**
 Es software propietario. Ver [LICENSE](LICENSE).
@@ -421,9 +425,9 @@ Ver [CHANGELOG.md](CHANGELOG.md). Resumen de la versión actual:
 
 ## Proyecto relacionado
 
-- **[Laguna Media](https://github.com/JonathanDevHurtado/LagunaMedia-App)** — la
-  app completa: reproductor de música y video, biblioteca con miniaturas,
-  conversión de códec, temas y versión Android.
+- **[Laguna Media-App](https://github.com/JonathanDevHurtado/LagunaMedia-App)** —
+  archivo histórico de la app "todo en uno" (reproductor, biblioteca, temas y
+  conversión de códec). Está archivado: no recibe versiones nuevas.
 
 ---
 
